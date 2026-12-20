@@ -1,1 +1,0 @@
-# rida.github.io
