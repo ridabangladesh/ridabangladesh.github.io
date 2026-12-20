@@ -29,12 +29,24 @@
     return '<article class="product">' +
       '<div class="photo"><img loading="lazy" src="' + esc(p.image || PLACEHOLDER) + '" alt="' + esc(p.name) + '" onerror="this.onerror=null;this.src=\'' + PLACEHOLDER.replace(/'/g, '%27') + '\'"></div>' +
       '<div class="pbody"><div class="brand">' + esc(p.brand) + '</div>' +
-      '<h3>' + esc(p.name) + '</h3>' + price +
+      '<h3>' + esc(p.name) + '</h3>' + (p.specs ? '<p class="spec">' + esc(p.specs) + '</p>' : '') + '<div class="pricerow">' + price + '</div>' +
       '<div class="pactions"><a class="details" href="https://wa.me/' + PHONE + '?text=' + msg + '" target="_blank" rel="noopener">Ask on WhatsApp</a>' +
       '<a class="call" href="tel:+' + PHONE + '">Call</a></div></div></article>';
   }
 
+  var chipsEl = document.getElementById('chips');
+  function buildChips(cats) {
+    chipsEl.innerHTML = '';
+    ['all'].concat(cats).forEach(function (c) {
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = 'chip'; b.dataset.cat = c;
+      b.textContent = c === 'all' ? 'All' : c;
+      b.addEventListener('click', function () { catEl.value = c; render(); document.getElementById('products').scrollIntoView(); });
+      chipsEl.appendChild(b);
+    });
+  }
   function render() {
+    Array.prototype.forEach.call(chipsEl.children, function (b) { b.setAttribute('aria-pressed', String(b.dataset.cat === catEl.value)); });
     var q = searchEl.value.trim().toLowerCase();
     var cat = catEl.value;
     var list = products.filter(function (p) {
@@ -64,6 +76,7 @@
       cats.forEach(function (c) {
         var o = document.createElement('option'); o.value = c; o.textContent = c; catEl.appendChild(o);
       });
+      buildChips(cats);
       render();
     })
     .catch(function () {
@@ -71,6 +84,7 @@
     });
 
   searchEl.addEventListener('input', render);
+  document.getElementById('searchBtn').addEventListener('click', function () { render(); document.getElementById('products').scrollIntoView(); });
   catEl.addEventListener('change', render);
   sortEl.addEventListener('change', render);
 })();
