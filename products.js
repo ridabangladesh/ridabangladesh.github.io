@@ -4,8 +4,8 @@
 const SHOP = {
   name: "Rida Bangladesh",
   city: "Rajshahi",
-  whatsapp: "+88 01409-477673",      // country code + number, no + or spaces
-  phoneDisplay: "01409477673",
+  whatsapp: "8801409477673",      // country code + number, no + or spaces
+  phoneDisplay: "01409-477673",
   address: "Your shop address, Rajshahi",
   hours: "Sat–Thu, 10:00 AM – 8:00 PM",
   facebook: "#"                    // your Facebook page link
@@ -23,47 +23,92 @@ const SECTIONS = [
 ];
 
 // ============================================================
-//  3) PRODUCTS: add, remove or edit lines
-//  price: BDT number, or 0 to show "Call for Price"
-//  stock: "in" or "out"      isNew: true shows the NEW! badge
-//  image: "images/file.jpg" (your own photo) or "" for none
+//  3) PRODUCTS
+//  One line per product:
+//  P(group, category, brand, "product name", price, "flags", "image")
+//
+//  price : BDT number, or 0 to show "Call for Price"
+//  flags : any of  hot  new  out   (example: "hot new" or "out" or "")
+//          hot = shows in the Hot Products section with a HOT badge
+//          new = NEW! badge     out = Sold Out
+//  image : optional. Your own photo, e.g. "images/hp15.jpg".
+//          Leave it out and the site shows a clean icon for the category.
 // ============================================================
+const P = (group, category, brand, name, price, flags = "", image = "") => ({
+  group, category, brand, name, price, image,
+  stock: flags.includes("out") ? "out" : "in",
+  isNew: flags.includes("new"),
+  hot: flags.includes("hot")
+});
+
 const PRODUCTS = [
-  // ---- Laptop ----
-  { group:"Laptop", category:"HP Laptop",     brand:"HP",     name:"HP 15 Intel Core i3 15.6 Inch FHD Laptop",       price:0, stock:"in",  isNew:true,  image:"" },
-  { group:"Laptop", category:"HP Laptop",     brand:"HP",     name:"HP 250 G10 Intel Core i5 15.6 Inch Laptop",      price:0, stock:"in",  isNew:false, image:"" },
-  { group:"Laptop", category:"Dell Laptop",   brand:"Dell",   name:"Dell Inspiron 15 Intel Core i5 Laptop",          price:0, stock:"in",  isNew:true,  image:"" },
-  { group:"Laptop", category:"Dell Laptop",   brand:"Dell",   name:"Dell Vostro 14 Intel Core i3 Laptop",            price:0, stock:"out", isNew:false, image:"" },
-  { group:"Laptop", category:"Lenovo Laptop", brand:"Lenovo", name:"Lenovo IdeaPad Slim 3 Core i5 8GB 512GB SSD",    price:0, stock:"in",  isNew:true,  image:"" },
-  { group:"Laptop", category:"Acer Laptop",   brand:"Acer",   name:"Acer Aspire 3 Ryzen 5 15.6 Inch Laptop",         price:0, stock:"in",  isNew:false, image:"" },
-  { group:"Laptop", category:"Asus Laptop",   brand:"Asus",   name:"ASUS Vivobook 15 Core i3 8GB 256GB SSD",         price:0, stock:"in",  isNew:false, image:"" },
+  // ---------- Laptop ----------
+  P("Laptop","HP Laptop","HP","HP 15 Intel Core i3 15.6 Inch FHD Laptop",0,"hot new"),
+  P("Laptop","HP Laptop","HP","HP 250 G10 Intel Core i5 15.6 Inch Laptop",0,""),
+  P("Laptop","HP Laptop","HP","HP Pavilion 14 Intel Core i5 Laptop",0,"hot"),
+  P("Laptop","Dell Laptop","Dell","Dell Inspiron 15 Intel Core i5 Laptop",0,"hot new"),
+  P("Laptop","Dell Laptop","Dell","Dell Vostro 14 Intel Core i3 Laptop",0,"out"),
+  P("Laptop","Dell Laptop","Dell","Dell Latitude 5420 Core i5 Business Laptop",0,""),
+  P("Laptop","Lenovo Laptop","Lenovo","Lenovo IdeaPad Slim 3 Core i5 8GB 512GB SSD",0,"hot new"),
+  P("Laptop","Lenovo Laptop","Lenovo","Lenovo ThinkPad E14 Core i5 Laptop",0,""),
+  P("Laptop","Lenovo Laptop","Lenovo","Lenovo LOQ Gaming Laptop RTX 3050",0,"hot"),
+  P("Laptop","Acer Laptop","Acer","Acer Aspire 3 Ryzen 5 15.6 Inch Laptop",0,""),
+  P("Laptop","Acer Laptop","Acer","Acer Nitro V Gaming Laptop",0,"new"),
+  P("Laptop","Asus Laptop","Asus","ASUS Vivobook 15 Core i3 8GB 256GB SSD",0,""),
+  P("Laptop","Asus Laptop","Asus","ASUS TUF Gaming F15 Laptop",0,"hot"),
 
-  // ---- Computer Components ----
-  { group:"Computer Components", category:"Processor",     brand:"Intel",    name:"Intel Core i5 Processor (Boxed)",         price:0, stock:"in",  isNew:true,  image:"" },
-  { group:"Computer Components", category:"Processor",     brand:"AMD",      name:"AMD Ryzen 5 Processor (Boxed)",           price:0, stock:"in",  isNew:false, image:"" },
-  { group:"Computer Components", category:"Motherboard",   brand:"Gigabyte", name:"Gigabyte B450M Motherboard",              price:0, stock:"in",  isNew:false, image:"" },
-  { group:"Computer Components", category:"RAM",           brand:"Corsair",  name:"Corsair Vengeance 16GB DDR4 3200MHz RAM", price:0, stock:"in",  isNew:false, image:"" },
-  { group:"Computer Components", category:"SSD",           brand:"Samsung",  name:"Samsung 980 500GB NVMe SSD",              price:0, stock:"in",  isNew:true,  image:"" },
-  { group:"Computer Components", category:"Hard Disk",     brand:"Seagate",  name:"Seagate Barracuda 1TB Desktop HDD",       price:0, stock:"in",  isNew:false, image:"" },
-  { group:"Computer Components", category:"Graphics Card", brand:"MSI",      name:"MSI GeForce GTX 1650 4GB Graphics Card",  price:0, stock:"out", isNew:false, image:"" },
-  { group:"Computer Components", category:"Power Supply",  brand:"Corsair",  name:"Corsair CV550 550W Power Supply",         price:0, stock:"in",  isNew:false, image:"" },
+  // ---------- Computer Components ----------
+  P("Computer Components","Processor","Intel","Intel Core i3 12100F Processor (Boxed)",0,"hot"),
+  P("Computer Components","Processor","Intel","Intel Core i5 12400F Processor (Boxed)",0,"hot new"),
+  P("Computer Components","Processor","Intel","Intel Core i7 12700K Processor (Boxed)",0,""),
+  P("Computer Components","Processor","AMD","AMD Ryzen 5 5600 Processor",0,"hot"),
+  P("Computer Components","Processor","AMD","AMD Ryzen 7 5700X Processor",0,""),
+  P("Computer Components","Motherboard","Gigabyte","Gigabyte B450M Motherboard",0,""),
+  P("Computer Components","Motherboard","MSI","MSI PRO B660M-E DDR4 Motherboard",0,"hot"),
+  P("Computer Components","Motherboard","Asus","ASUS Prime H610M-K DDR4 Motherboard",0,"new"),
+  P("Computer Components","RAM","Corsair","Corsair Vengeance 16GB DDR4 3200MHz RAM",0,"hot"),
+  P("Computer Components","RAM","Kingston","Kingston Fury 8GB DDR4 3200MHz RAM",0,"hot"),
+  P("Computer Components","RAM","Adata","Adata 8GB DDR4 3200MHz Laptop RAM",0,""),
+  P("Computer Components","SSD","Samsung","Samsung 980 500GB NVMe SSD",0,"hot new"),
+  P("Computer Components","SSD","Kingston","Kingston NV2 1TB NVMe SSD",0,"new"),
+  P("Computer Components","SSD","WD","WD Green 480GB SATA SSD",0,"hot"),
+  P("Computer Components","Hard Disk","Seagate","Seagate Barracuda 1TB Desktop HDD",0,""),
+  P("Computer Components","Hard Disk","WD","WD Blue 2TB Desktop HDD",0,""),
+  P("Computer Components","Graphics Card","MSI","MSI GeForce GTX 1650 4GB Graphics Card",0,"out"),
+  P("Computer Components","Graphics Card","Gigabyte","Gigabyte RTX 3060 12GB Graphics Card",0,"hot"),
+  P("Computer Components","Power Supply","Corsair","Corsair CV550 550W Power Supply",0,""),
+  P("Computer Components","Power Supply","Cooler Master","Cooler Master MWE 650W Power Supply",0,""),
+  P("Computer Components","Casing","Cooler Master","Cooler Master MasterBox Q300L Casing",0,"hot"),
+  P("Computer Components","Casing","Deepcool","Deepcool Macube 110 Casing",0,"new"),
 
-  // ---- Monitors ----
-  { group:"Monitors", category:"Dell Monitor",    brand:"Dell",    name:"Dell 22 Inch Full HD Monitor",           price:0, stock:"in", isNew:false, image:"" },
-  { group:"Monitors", category:"HP Monitor",      brand:"HP",      name:"HP 24 Inch FHD IPS Monitor",             price:0, stock:"in", isNew:true,  image:"" },
-  { group:"Monitors", category:"Samsung Monitor", brand:"Samsung", name:"Samsung 27 Inch Curved Monitor",         price:0, stock:"in", isNew:false, image:"" },
-  { group:"Monitors", category:"Acer Monitor",    brand:"Acer",    name:"Acer Nitro 27 Inch 165Hz Gaming Monitor",price:0, stock:"out",isNew:false, image:"" },
+  // ---------- Monitors ----------
+  P("Monitors","Dell Monitor","Dell","Dell 22 Inch Full HD Monitor",0,"hot"),
+  P("Monitors","Dell Monitor","Dell","Dell 24 Inch IPS Monitor",0,""),
+  P("Monitors","HP Monitor","HP","HP 24 Inch FHD IPS Monitor",0,"hot new"),
+  P("Monitors","HP Monitor","HP","HP 27 Inch FHD Monitor",0,""),
+  P("Monitors","Samsung Monitor","Samsung","Samsung 27 Inch Curved Monitor",0,""),
+  P("Monitors","Acer Monitor","Acer","Acer Nitro 27 Inch 165Hz Gaming Monitor",0,"out"),
+  P("Monitors","MSI Monitor","MSI","MSI 24 Inch 144Hz Gaming Monitor",0,"hot"),
 
-  // ---- Computer Accessories ----
-  { group:"Computer Accessories", category:"Mouse",     brand:"Logitech", name:"Logitech Wireless Mouse",             price:0, stock:"in", isNew:false, image:"" },
-  { group:"Computer Accessories", category:"Keyboard",  brand:"A4Tech",   name:"A4Tech Keyboard and Mouse Combo",     price:0, stock:"in", isNew:false, image:"" },
-  { group:"Computer Accessories", category:"Headphone", brand:"Sony",     name:"Sony Wired Headphone",                price:0, stock:"in", isNew:true,  image:"" },
-  { group:"Computer Accessories", category:"Pen Drive", brand:"SanDisk",  name:"SanDisk 64GB USB 3.0 Pen Drive",      price:0, stock:"in", isNew:false, image:"" },
-  { group:"Computer Accessories", category:"UPS",       brand:"APC",      name:"APC 650VA UPS",                       price:0, stock:"in", isNew:false, image:"" },
+  // ---------- Computer Accessories ----------
+  P("Computer Accessories","Mouse","Logitech","Logitech B170 Wireless Mouse",0,"hot"),
+  P("Computer Accessories","Mouse","A4Tech","A4Tech Optical Wired Mouse",0,""),
+  P("Computer Accessories","Keyboard","A4Tech","A4Tech Keyboard and Mouse Combo",0,""),
+  P("Computer Accessories","Keyboard","Redragon","Redragon Mechanical Gaming Keyboard",0,"hot new"),
+  P("Computer Accessories","Headphone","Sony","Sony Wired Headphone",0,"new"),
+  P("Computer Accessories","Headphone","Havit","Havit Gaming Headset with Mic",0,"hot"),
+  P("Computer Accessories","Speaker","Edifier","Edifier 2.0 Multimedia Speaker",0,""),
+  P("Computer Accessories","Webcam","Logitech","Logitech C270 HD Webcam",0,"hot"),
+  P("Computer Accessories","Pen Drive","SanDisk","SanDisk 64GB USB 3.0 Pen Drive",0,"hot"),
+  P("Computer Accessories","Pen Drive","Kingston","Kingston 32GB USB Pen Drive",0,""),
+  P("Computer Accessories","UPS","APC","APC 650VA UPS",0,"hot"),
+  P("Computer Accessories","UPS","Power Guard","Power Guard 1000VA UPS",0,""),
 
-  // ---- Networking & Office ----
-  { group:"Networking & Office", category:"Router",  brand:"TP-Link", name:"TP-Link Dual Band Wi-Fi Router",   price:0, stock:"in", isNew:true,  image:"" },
-  { group:"Networking & Office", category:"Router",  brand:"Tenda",   name:"Tenda 300Mbps Wi-Fi Router",       price:0, stock:"in", isNew:false, image:"" },
-  { group:"Networking & Office", category:"Printer", brand:"Canon",   name:"Canon Inkjet All-in-One Printer",  price:0, stock:"in", isNew:false, image:"" },
-  { group:"Networking & Office", category:"Printer", brand:"Epson",   name:"Epson EcoTank Printer",            price:0, stock:"in", isNew:false, image:"" }
+  // ---------- Networking & Office ----------
+  P("Networking & Office","Router","TP-Link","TP-Link Archer C6 Dual Band Wi-Fi Router",0,"hot new"),
+  P("Networking & Office","Router","Tenda","Tenda 300Mbps Wi-Fi Router",0,"hot"),
+  P("Networking & Office","Router","Mercusys","Mercusys AC1200 Wi-Fi Router",0,""),
+  P("Networking & Office","Printer","Canon","Canon Inkjet All-in-One Printer",0,""),
+  P("Networking & Office","Printer","Epson","Epson EcoTank L3250 Printer",0,"hot"),
+  P("Networking & Office","Printer","HP","HP LaserJet Pro Mono Printer",0,"new")
 ];
