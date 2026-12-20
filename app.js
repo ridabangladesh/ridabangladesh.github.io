@@ -1,1 +1,76 @@
-const grid=document.getElementById('grid'),search=document.getElementById('search'),category=document.getElementById('category'),sort=document.getElementById('sort'),count=document.getElementById('count');let products=[];const money=n=>n==null||n===''?'Call for price':'৳ '+Number(n).toLocaleString('en-BD');fetch('products.json').then(r=>{if(!r.ok)throw Error('Catalogue unavailable');return r.json()}).then(data=>{products=data;[...new Set(data.map(p=>p.category))].sort().forEach(c=>{let o=document.createElement('option');o.value=c;o.textContent=c;category.append(o)});render()}).catch(()=>grid.innerHTML='<p>Products could not be loaded. Please refresh the page.</p>');function render(){let q=search.value.toLowerCase(),c=category.value,list=products.filter(p=>(c==='all'||p.category===c)&&[p.name,p.brand,p.specs].join(' ').toLowerCase().includes(q));if(sort.value==='low')list.sort((a,b)=>(a.price||Infinity)-(b.price||Infinity));if(sort.value==='high')list.sort((a,b)=>(b.price||0)-(a.price||0));count.textContent=`${list.length} products`;grid.innerHTML=list.length?'':'<p>No matching products found.</p>';list.forEach(p=>{let card=document.createElement('article');card.className='product';let safeName=(p.name||'Product').replace(/[&<>"']/g,s=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[s]));card.innerHTML=`<div class="photo"><img loading="lazy" src="${p.image}" alt="${safeName}" onerror="this.style.display='none'"></div><div class="pbody"><div class="brand">${p.brand||p.category}</div><h3>${safeName}</h3><span class="price">${money(p.price)}</span>${p.oldPrice? ` <span class="old">${money(p.oldPrice)}</span>`:''}<div class="pactions"><a class="details" href="${p.url}" target="_blank" rel="noopener">Specifications</a><a class="call" href="tel:+8801409477673">Confirm price</a></div></div>`;grid.append(card)})}search.addEventListener('input',render);category.addEventListener('change',render);sort.addEventListener('change',render);document.getElementById('year').textContent=new Date().getFullYear();
+(function () {
+  var PHONE = '8801409477673';
+  var grid = document.getElementById('grid');
+  var searchEl = document.getElementById('search');
+  var catEl = document.getElementById('category');
+  var sortEl = document.getElementById('sort');
+  var countEl = document.getElementById('count');
+  var products = [];
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+  function hasPrice(p) { return typeof p.price === 'number' && p.price > 0; }
+  function money(n) { return '৳' + Number(n).toLocaleString('en-US'); }
+
+  var PLACEHOLDER = 'data:image/svg+xml;utf8,' + encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="200" height="160"><rect width="200" height="160" fill="#f7f9f7"/><text x="100" y="86" font-family="sans-serif" font-size="14" fill="#9aa39d" text-anchor="middle">Image coming soon</text></svg>');
+
+  function card(p) {
+    var msg = encodeURIComponent('Hello Rida Bangladesh, I want to know about: ' + p.name);
+    var price = hasPrice(p)
+      ? '<span class="price">' + money(p.price) + '</span>' +
+        (typeof p.oldPrice === 'number' && p.oldPrice > p.price ? '<span class="old">' + money(p.oldPrice) + '</span>' : '')
+      : '<span class="price" style="font-size:14px">Call for price</span>';
+    return '<article class="product">' +
+      '<div class="photo"><img loading="lazy" src="' + esc(p.image || PLACEHOLDER) + '" alt="' + esc(p.name) + '" onerror="this.onerror=null;this.src=\'' + PLACEHOLDER.replace(/'/g, '%27') + '\'"></div>' +
+      '<div class="pbody"><div class="brand">' + esc(p.brand) + '</div>' +
+      '<h3>' + esc(p.name) + '</h3>' + price +
+      '<div class="pactions"><a class="details" href="https://wa.me/' + PHONE + '?text=' + msg + '" target="_blank" rel="noopener">Ask on WhatsApp</a>' +
+      '<a class="call" href="tel:+' + PHONE + '">Call</a></div></div></article>';
+  }
+
+  function render() {
+    var q = searchEl.value.trim().toLowerCase();
+    var cat = catEl.value;
+    var list = products.filter(function (p) {
+      if (cat !== 'all' && p.category !== cat) return false;
+      if (!q) return true;
+      return (p.name + ' ' + p.brand + ' ' + p.category + ' ' + (p.specs || '')).toLowerCase().indexOf(q) !== -1;
+    });
+    var s = sortEl.value;
+    if (s !== 'default') {
+      list = list.slice().sort(function (a, b) {
+        var ap = hasPrice(a) ? a.price : Infinity, bp = hasPrice(b) ? b.price : Infinity;
+        if (ap === bp) return 0;
+        if (ap === Infinity) return 1;
+        if (bp === Infinity) return -1;
+        return s === 'low' ? ap - bp : bp - ap;
+      });
+    }
+    countEl.textContent = list.length + ' product' + (list.length === 1 ? '' : 's');
+    grid.innerHTML = list.length ? list.map(card).join('') : '<p class="loading">No products found.</p>';
+  }
+
+  fetch('products.json')
+    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function (data) {
+      products = Array.isArray(data) ? data : [];
+      var cats = Array.from(new Set(products.map(function (p) { return p.category; }).filter(Boolean))).sort();
+      cats.forEach(function (c) {
+        var o = document.createElement('option'); o.value = c; o.textContent = c; catEl.appendChild(o);
+      });
+      render();
+    })
+    .catch(function () {
+      grid.innerHTML = '<p class="loading">Could not load products. Please refresh or call 01409477673.</p>';
+    });
+
+  searchEl.addEventListener('input', render);
+  catEl.addEventListener('change', render);
+  sortEl.addEventListener('change', render);
+})();
