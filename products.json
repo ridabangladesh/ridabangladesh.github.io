@@ -483,4 +483,231 @@
     "brand": "Western Digital",
     "price": null,
     "oldPrice": null,
-    "specs": "Interface: SATA III; Capacity: 1TB; S
+    "specs": "Interface: SATA III; Capacity: 1TB; Speed: 7200 RPM; Cache: 64MB"
+  },
+  {
+    "image": "images/seagate-barracuda-2tb-3-5-desktop-hard-disk.jpg",
+    "name": "Seagate Barracuda 2TB 3.5\" Desktop Hard Disk",
+    "category": "HDD",
+    "brand": "Seagate",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Interface: SATA III; Capacity: 2TB; Speed: 7200 RPM; Cache: 256MB"
+  },
+  {
+    "image": "images/intel-core-i3-12100-12th-gen-processor.jpg",
+    "name": "Intel Core i3-12100 12th Gen Processor",
+    "category": "Processor",
+    "brand": "Intel",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Socket: LGA1700; Cores/Threads: 4 / 8; Max Turbo: Up to 4.3GHz; Integrated Graphics: Intel UHD 730"
+  },
+  {
+    "image": "images/intel-core-i5-12400-12th-gen-processor.jpg",
+    "name": "Intel Core i5-12400 12th Gen Processor",
+    "category": "Processor",
+    "brand": "Intel",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Socket: LGA1700; Cores/Threads: 6 / 12; Max Turbo: Up to 4.4GHz; Integrated Graphics: Intel UHD 730"
+  },
+  {
+    "image": "images/amd-ryzen-5-5600-processor.jpg",
+    "name": "AMD Ryzen 5 5600 Processor",
+    "category": "Processor",
+    "brand": "AMD",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Socket: AM4; Cores/Threads: 6 / 12; Max Boost: Up to 4.4GHz; Cooler: Wraith Stealth included"
+  },
+  {
+    "image": "images/gigabyte-h510m-h-micro-atx-motherboard.jpg",
+    "name": "Gigabyte H510M-H Micro ATX Motherboard",
+    "category": "Motherboard",
+    "brand": "Gigabyte",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Socket: LGA1200; Memory: DDR4; Form Factor: Micro ATX; Chipset: Intel H510"
+  },
+  {
+    "image": "images/asus-prime-b550m-k-micro-atx-motherboard.jpg",
+    "name": "ASUS Prime B550M-K Micro ATX Motherboard",
+    "category": "Motherboard",
+    "brand": "ASUS",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Socket: AM4; Memory: DDR4; Form Factor: Micro ATX; Chipset: AMD B550"
+  },
+  {
+    "image": "images/msi-pro-h610m-e-ddr4-micro-atx-motherboard.jpg",
+    "name": "MSI PRO H610M-E DDR4 Micro ATX Motherboard",
+    "category": "Motherboard",
+    "brand": "MSI",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Socket: LGA1700; Memory: DDR4; Form Factor: Micro ATX; Chipset: Intel H610"
+  },
+  {
+    "image": "images/corsair-cv550-550w-80-plus-bronze-power-supply.jpg",
+    "name": "Corsair CV550 550W 80 Plus Bronze Power Supply",
+    "category": "Power Supply",
+    "brand": "Corsair",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Power: 550W; Efficiency: 80 Plus Bronze; Fan: 120mm; Connectors: ATX 24-pin, EPS, PCIe, SATA"
+  },
+  {
+    "image": "images/tp-link-archer-c6-ac1200-dual-band-gigabit-router.jpg",
+    "name": "TP-Link Archer C6 AC1200 Dual Band Gigabit Router",
+    "category": "Router",
+    "brand": "TP-Link",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Speed: AC1200 (867 + 300 Mbps); Ports: 4x Gigabit LAN, 1x Gigabit WAN; Antennas: 4 external"
+  },
+  {
+    "image": "images/tp-link-tl-wr840n-300mbps-wireless-router.jpg",
+    "name": "TP-Link TL-WR840N 300Mbps Wireless Router",
+    "category": "Router",
+    "brand": "TP-Link",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Speed: 300 Mbps (2.4GHz); Ports: 4x 10/100 LAN, 1x 10/100 WAN; Antennas: 2 external"
+  },
+  {
+    "image": "images/tp-link-archer-ax23-ax1800-wi-fi-6-router.jpg",
+    "name": "TP-Link Archer AX23 AX1800 Wi-Fi 6 Router",
+    "category": "Router",
+    "brand": "TP-Link",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Speed: AX1800 (1201 + 574 Mbps); Wi-Fi Standard: Wi-Fi 6; Ports: 4x Gigabit LAN, 1x Gigabit WAN"
+  },
+  {
+    "image": "images/tp-link-tl-wn725n-150mbps-wireless-nano-usb-adapter.jpg",
+    "name": "TP-Link TL-WN725N 150Mbps Wireless Nano USB Adapter",
+    "category": "Network",
+    "brand": "TP-Link",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Speed: 150 Mbps (2.4GHz); Interface: USB 2.0; Size: Nano"
+  },
+  {
+    "image": "images/tp-link-ue300-usb-3-0-to-gigabit-ethernet-adapter.jpg",
+    "name": "TP-Link UE300 USB 3.0 to Gigabit Ethernet Adapter",
+    "category": "Network",
+    "brand": "TP-Link",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Interface: USB 3.0; Speed: 10/100/1000 Mbps; Type: Ethernet network adapter"
+  },
+  {
+    "image": "images/logitech-c270-hd-webcam.jpg",
+    "name": "Logitech C270 HD Webcam",
+    "category": "Webcam",
+    "brand": "Logitech",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Video: HD 720p; Photo: 3MP; Features: Built-in mic, Auto light correction"
+  },
+  {
+    "image": "images/logitech-c920-hd-pro-webcam.jpg",
+    "name": "Logitech C920 HD Pro Webcam",
+    "category": "Webcam",
+    "brand": "Logitech",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Video: Full HD 1080p at 30fps; Features: Dual stereo mics, Autofocus, Auto light correction"
+  },
+  {
+    "image": "images/logitech-h111-stereo-headset.jpg",
+    "name": "Logitech H111 Stereo Headset",
+    "category": "Headphone",
+    "brand": "Logitech",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Connection: 3.5mm; Type: Over-ear headset; Features: Rotating boom mic, In-line volume control"
+  },
+  {
+    "image": "images/logitech-h390-usb-headset.jpg",
+    "name": "Logitech H390 USB Headset",
+    "category": "Headphone",
+    "brand": "Logitech",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Connection: USB; Type: Over-ear headset; Features: Noise-cancelling mic, In-line controls"
+  },
+  {
+    "image": "images/sony-wh-ch510-wireless-headphone.jpg",
+    "name": "Sony WH-CH510 Wireless Headphone",
+    "category": "Headphone",
+    "brand": "Sony",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Connection: Bluetooth 5.0; Battery: Up to 35 hours; Features: Built-in mic, On-ear design"
+  },
+  {
+    "image": "images/edifier-r1280db-bookshelf-bluetooth-speaker.jpg",
+    "name": "Edifier R1280DB Bookshelf Bluetooth Speaker",
+    "category": "Speaker",
+    "brand": "Edifier",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Output: 42W RMS (2.0); Inputs: Bluetooth, Optical, Coaxial, RCA; Features: Remote control"
+  },
+  {
+    "image": "images/apc-back-ups-bx625ci-ms-625va-ups.jpg",
+    "name": "APC Back-UPS BX625CI-MS 625VA UPS",
+    "category": "UPS",
+    "brand": "APC",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Capacity: 625VA / 325W; Outlets: 4; Type: Line-interactive"
+  },
+  {
+    "image": "images/canon-pixma-g2010-ink-tank-printer.jpg",
+    "name": "Canon Pixma G2010 Ink Tank Printer",
+    "category": "Printer",
+    "brand": "Canon",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Type: Ink tank all-in-one (print, scan, copy); Print Resolution: Up to 4800 x 1200 dpi; Connection: USB"
+  },
+  {
+    "image": "images/epson-l3210-ecotank-all-in-one-printer.jpg",
+    "name": "Epson L3210 EcoTank All-in-One Printer",
+    "category": "Printer",
+    "brand": "Epson",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Type: Ink tank all-in-one (print, scan, copy); Connection: USB; Features: High-yield refillable ink tanks"
+  },
+  {
+    "image": "images/sandisk-cruzer-blade-32gb-usb-2-0-pen-drive.jpg",
+    "name": "SanDisk Cruzer Blade 32GB USB 2.0 Pen Drive",
+    "category": "Pen Drive",
+    "brand": "SanDisk",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Capacity: 32GB; Interface: USB 2.0; Design: Compact, capless"
+  },
+  {
+    "image": "images/sandisk-ultra-flair-64gb-usb-3-0-pen-drive.jpg",
+    "name": "SanDisk Ultra Flair 64GB USB 3.0 Pen Drive",
+    "category": "Pen Drive",
+    "brand": "SanDisk",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Capacity: 64GB; Interface: USB 3.0; Read Speed: Up to 150 MB/s"
+  },
+  {
+    "image": "images/tp-link-tapo-c200-pan-tilt-wi-fi-security-camera.jpg",
+    "name": "TP-Link Tapo C200 Pan/Tilt Wi-Fi Security Camera",
+    "category": "Camera",
+    "brand": "TP-Link",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Video: 1080p Full HD; Features: Pan/tilt, Night vision, Two-way audio; Storage: microSD up to 256GB"
+  }
+]
