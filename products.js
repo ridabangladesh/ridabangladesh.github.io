@@ -2,10 +2,10 @@
 //  1) SHOP SETTINGS: change these first
 // ============================================================
 const SHOP = {
-  name: "Rida Computers",
+  name: "Rida Bangladesh",
   city: "Rajshahi",
-  whatsapp: "8801XXXXXXXXX",      // country code + number, no + or spaces
-  phoneDisplay: "01XXX-XXXXXX",
+  whatsapp: "+88 01409-477673",      // country code + number, no + or spaces
+  phoneDisplay: "01409477673",
   address: "Your shop address, Rajshahi",
   hours: "Sat–Thu, 10:00 AM – 8:00 PM",
   facebook: "#"                    // your Facebook page link
