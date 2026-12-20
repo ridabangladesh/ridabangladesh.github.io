@@ -1,0 +1,50 @@
+[
+  {
+    "image": "https://www.startech.com.bd/image/cache/catalog/monitor/gigasonic/rda-1705m/rda-1705m-01-228x228.webp",
+    "name": "Gigasonic RDA-1707W 17 Inch LED Square Monitor",
+    "category": "Monitor",
+    "brand": "Gigasonic",
+    "price": 4300,
+    "oldPrice": 5200,
+    "specs": "Maximum Resolution: 1600 x 900p; Display: LED, 60Hz, 5ms; Ports: 1x HDMI, 1x VGA",
+    "url": "https://www.startech.com.bd/gigasonic-rda-1707w-monitor"
+  },
+  {
+    "image": "https://www.startech.com.bd/image/cache/catalog/monitor/gigasonic/rb-g195s-300c/rb-g195s-300c-228x228.webp",
+    "name": "Gigasonic RB-G185S-300C 18.5 inch HD LED Monitor",
+    "category": "Monitor",
+    "brand": "Gigasonic",
+    "price": 4999,
+    "oldPrice": 5900,
+    "specs": "Resolution: HD 1366 x 768; Display: LED, 60Hz, 5ms; Ports: HDMI, VGA",
+    "url": "https://www.startech.com.bd/gigasonic-rb-g185s-300c-monitor"
+  },
+  {
+    "image": "https://www.startech.com.bd/image/cache/catalog/monitor/gigasonic/gs-21-5m/gs-21-5m-228x228.webp",
+    "name": "Gigasonic RB-G215S-400C 21.5 inch FHD LED Monitor",
+    "category": "Monitor",
+    "brand": "Gigasonic",
+    "price": 6400,
+    "oldPrice": 6700,
+    "specs": "Resolution: FHD 1920 x 1080; Display: LED, 60Hz, 5ms; Ports: HDMI, VGA",
+    "url": "https://www.startech.com.bd/gigasonic-rb-g215s-400c-monitor"
+  },
+  {
+    "image": "https://www.startech.com.bd/image/cache/catalog/monitor/gigasonic/gs-215fhd500s9-75hz/gs-215fhd500s9-75hz-11-01-228x228.webp",
+    "name": "Gigasonic GS-21.5FHD500S9 21.5 inch 75Hz FHD IPS Gaming Monitor",
+    "category": "Monitor",
+    "brand": "Gigasonic",
+    "price": 7500,
+    "specs": "Resolution: FHD 1920 x 1080; Display: IPS, 75Hz, 5ms; Ports: HDMI, VGA",
+    "url": "https://www.startech.com.bd/gigasonic-gs-215fhd500s9-75hz-monitor"
+  },
+  {
+    "image": "https://www.startech.com.bd/image/cache/catalog/monitor/dahua/dhi-lm19-l200n/dhi-lm19-l200n-01-228x228.webp",
+    "name": "Dahua DHI-LM19-L200N 19.5 inch 75Hz HD+ Monitor",
+    "category": "Monitor",
+    "brand": "Dahua",
+    "price": 8200,
+    "specs": "Resolution: HD+ 1600 x 900; Display: TN, 75Hz, 5ms; Ports: HDMI, VGA",
+    "url": "https://www.startech.com.bd/dahua-dhi-lm19-l200n-monitor"
+  }
+]
