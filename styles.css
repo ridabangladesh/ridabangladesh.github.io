@@ -60,3 +60,22 @@ footer{background:var(--paper);border-top:1px solid var(--line)}.foot span{font-
 .dock a:first-child{background:var(--green);color:#fff}.dock a:last-child{background:var(--tag)}
 body{padding-bottom:50px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* product detail page */
+.detail-page{padding:28px 0 72px}
+.crumbs{display:flex;flex-wrap:wrap;gap:8px;font-size:13px;color:var(--muted);margin-bottom:22px}.crumbs a{text-decoration:none;color:var(--green2);font-weight:600}.crumbs a:hover{text-decoration:underline}
+.d-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:40px;align-items:start}
+.d-photo{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:24px;display:grid;place-items:center;aspect-ratio:1/1}
+.d-photo img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply}
+.d-info h1{font-size:clamp(24px,3.4vw,36px);font-weight:800;line-height:1.15;letter-spacing:-.02em;margin:6px 0 16px}
+.d-price .price{font-size:30px}.d-note{font-size:13.5px;color:var(--muted);margin:14px 0 20px;max-width:46ch}
+.d-actions{display:flex;gap:12px;flex-wrap:wrap}.solid{background:var(--green);color:#fff}
+.d-specs{margin-top:44px}.d-specs h2,.related h2{font-size:24px;font-weight:800;letter-spacing:-.02em;margin-bottom:14px}
+.d-specs table{width:100%;border-collapse:collapse;border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.d-specs th,.d-specs td{padding:11px 16px;text-align:left;font-size:14px;border-bottom:1px solid var(--line);vertical-align:top}
+.d-specs th{width:34%;background:var(--paper);font-weight:600;color:var(--muted)}
+.d-specs tr:last-child th,.d-specs tr:last-child td{border-bottom:0}
+.related{margin-top:56px}
+.empty{padding:48px 0;max-width:52ch}.empty h1{font-size:28px;margin-bottom:10px}.empty p{color:var(--muted)}
+.light-g{background:var(--green);color:#fff}
+.photo,.pbody h3 a{text-decoration:none;color:inherit}.pbody h3 a:hover{color:var(--green2)}
+@media(max-width:800px){.d-grid{grid-template-columns:1fr;gap:22px}.d-photo{aspect-ratio:4/3}.d-specs th{width:42%}}
