@@ -14,6 +14,7 @@
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
     });
   }
+  function slug(n) { return String(n).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, ''); }
   function hasPrice(p) { return typeof p.price === 'number' && p.price > 0; }
   function money(n) { return '৳' + Number(n).toLocaleString('en-US'); }
 
@@ -21,16 +22,16 @@
     '<svg xmlns="http://www.w3.org/2000/svg" width="200" height="160"><rect width="200" height="160" fill="#f7f9f7"/><text x="100" y="86" font-family="sans-serif" font-size="14" fill="#9aa39d" text-anchor="middle">Image coming soon</text></svg>');
 
   function card(p) {
-    var msg = encodeURIComponent('Hello Rida Bangladesh, I want to know about: ' + p.name);
+    var href = 'product.html?p=' + encodeURIComponent(slug(p.name));
     var price = hasPrice(p)
       ? '<span class="price">' + money(p.price) + '</span>' +
         (typeof p.oldPrice === 'number' && p.oldPrice > p.price ? '<span class="old">' + money(p.oldPrice) + '</span>' : '')
       : '<span class="price" style="font-size:14px">Call for price</span>';
     return '<article class="product">' +
-      '<div class="photo"><img loading="lazy" src="' + esc(p.image || PLACEHOLDER) + '" alt="' + esc(p.name) + '" onerror="this.onerror=null;this.src=\'' + PLACEHOLDER.replace(/'/g, '%27') + '\'"></div>' +
+      '<a class="photo" href="' + href + '"><img loading="lazy" src="' + esc(p.image || PLACEHOLDER) + '" alt="' + esc(p.name) + '" onerror="this.onerror=null;this.src=\'' + PLACEHOLDER.replace(/'/g, '%27') + '\'"></a>' +
       '<div class="pbody"><div class="brand">' + esc(p.brand) + '</div>' +
-      '<h3>' + esc(p.name) + '</h3>' + (p.specs ? '<p class="spec">' + esc(p.specs) + '</p>' : '') + '<div class="pricerow">' + price + '</div>' +
-      '<div class="pactions"><a class="details" href="https://wa.me/' + PHONE + '?text=' + msg + '" target="_blank" rel="noopener">Ask on WhatsApp</a>' +
+      '<h3><a href="' + href + '">' + esc(p.name) + '</a></h3>' + (p.specs ? '<p class="spec">' + esc(p.specs) + '</p>' : '') + '<div class="pricerow">' + price + '</div>' +
+      '<div class="pactions"><a class="details" href="' + href + '">View details</a>' +
       '<a class="call" href="tel:+' + PHONE + '">Call</a></div></div></article>';
   }
 
@@ -77,6 +78,8 @@
         var o = document.createElement('option'); o.value = c; o.textContent = c; catEl.appendChild(o);
       });
       buildChips(cats);
+      var pre = new URLSearchParams(location.search).get('cat');
+      if (pre && cats.indexOf(pre) !== -1) catEl.value = pre;
       render();
     })
     .catch(function () {
