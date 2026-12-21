@@ -98,7 +98,7 @@ footer .logo { color: #ffffff; }
 .empty { grid-column: 1 / -1; text-align: center; padding: 3rem 1rem; color: var(--muted); font-size: 1rem; }
 
 /* Logo */
-.logo img{display:block;height:68px;width:auto}
+.logo img{display:block;height:46px;width:auto}
 .top .wrap{padding-top:.35rem;padding-bottom:.35rem}
 footer .logo{background:#fff;border-radius:8px;padding:.5rem}
 .card a.thumb{display:block}
@@ -134,7 +134,7 @@ footer .logo{background:#fff;border-radius:8px;padding:.5rem}
 .card{content-visibility:auto;contain-intrinsic-size:auto 380px}
 @media (max-width:640px){
 .top .nav-call{display:none}
-.logo img{height:52px}
+.logo img{height:38px}
 .hero{padding:1.5rem .75rem 1rem}
 .hero-search input,.tools select{font-size:16px;min-width:0}
 .chips{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;padding-bottom:.4rem}
