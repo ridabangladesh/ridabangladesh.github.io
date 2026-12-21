@@ -1,6 +1,6 @@
 [
   {
-    "image": "images/https://www.startech.com.bd/image/cache/catalog/monitor/gigasonic/rda-1705m/rda-1705m-01-500x500.webp",
+    "image": "images/gigasonic-rda-1707w-17-inch-led-square-monitor.jpg",
     "name": "Gigasonic RDA-1707W 17 Inch LED Square Monitor",
     "category": "Monitor",
     "brand": "Gigasonic",
@@ -709,5 +709,590 @@
     "price": null,
     "oldPrice": null,
     "specs": "Video: 1080p Full HD; Features: Pan/tilt, Night vision, Two-way audio; Storage: microSD up to 256GB"
+  },
+  {
+    "image": "images/ramsta-s800-120gb-sata3-2-5-inch-ssd.jpg",
+    "name": "Ramsta S800 120GB SATA3 2.5 inch SSD",
+    "category": "SSD",
+    "brand": "Ramsta",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Size: 2.5 inch; External Interface: SATA 3; Supporting Max. Hard Drive Capacity: 120GB; Usage Application: Client PCs; Interface: SATA3 6Gb/s (compatible with SATA3 3Gb/s and SATA3 1.5Gb/s); NAND Flash Memory: 3D NAND; Controller: SMI; Sequential Read: Max. 562MB/s; Sequential Write: Max. 468MB/s"
+  },
+  {
+    "image": "images/swat-ssd-120gb-sata-2-3inch.jpg",
+    "name": "Swat SSD 120GB SATA 2.3Inch",
+    "category": "SSD",
+    "brand": "Swat",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Model: SWAT SCS69 120GB; Type: Internal SSD; Storage: 120GB; Form Factor (Inch): 2.5 Inch; Interface(s): SATAIII 6GB/s; Read Speed (Max.): Up To 590MB/s; Write Speed (Max.): Up To 500MB/s; Color: Black"
+  },
+  {
+    "image": "images/microlab-tmn1-4-1-black-multimedia-speaker.jpg",
+    "name": "Microlab TMN1 4:1 Black Multimedia Speaker",
+    "category": "Speaker",
+    "brand": "Microlab",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Channel: 4:1; Connectivity Mode: Wired; Memory Card Slot: No; USB Port: No; Remote Control: No; FM Radio: No; Voice Enabled: No; Touch Controls: No"
+  },
+  {
+    "image": "images/microlab-g102bt-2-1-multimedia-bluetooth-speaker.jpg",
+    "name": "Microlab G102BT 2.1 Multimedia Bluetooth Speaker",
+    "category": "Speaker",
+    "brand": "Microlab",
+    "price": null,
+    "oldPrice": null,
+    "specs": "2.1 Multimedia M-Series Speaker; Output power: RMS 20W (5W X2 + 10W); Interfaces: Bluetooth, Aux, USB, SD card, FM Radio, Remote; Volume and Bass knob on the side of the woofer for easy access"
+  },
+  {
+    "image": "images/microlab-tmn1-2-1-speaker.jpg",
+    "name": "Microlab TMN1 2:1 Speaker",
+    "category": "Speaker",
+    "brand": "Microlab",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Channel: 2:1; Connectivity Mode: Wired; Memory Card Slot: No; USB Port: No; Remote Control: No; FM Radio: No; Voice Enabled: No; Touch Controls: No"
+  },
+  {
+    "image": "images/microlab-ktv100-wireless-mini-karaoke-speaker.jpg",
+    "name": "Microlab KTV100 Wireless Mini Karaoke Speaker",
+    "category": "Speaker",
+    "brand": "Microlab",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Power: 20W RMS (10W × 2); Battery & Playback: 1500mAh, up to ~4 hours; Connectivity: Bluetooth, USB, TF Card, AUX; 2 Wireless Microphones (Karaoke Support)"
+  },
+  {
+    "image": "images/microlab-tmn8bt-2-1-multimedia-wooden-bluetooth-speake.jpg",
+    "name": "Microlab TMN8BT 2.1 Multimedia Wooden Bluetooth Speake",
+    "category": "Speaker",
+    "brand": "Microlab",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Channel: 2:1; Connectivity Mode: Bluetooth & Wired; Memory Card Slot: No; USB Port: No; Remote Control: No; FM Radio: No; Voice Enabled: No; Color: Wooden"
+  },
+  {
+    "image": "images/microlab-ktv203-1-0-bluetooth-black-grey-portable-bag-karaoke-speaker.jpg",
+    "name": "Microlab KTV203 1:0 Bluetooth Black & Grey Portable Bag Karaoke Speaker",
+    "category": "Speaker",
+    "brand": "Microlab",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Channel : 1:0; Connectivity Mode : Bluetooth & Wired; Memory Card Slot : Unmentioned; USB Port : Yes; Color : Black & Grey"
+  },
+  {
+    "image": "images/microlab-m105bt-2-1-bluetooth-black-multimedia-speaker.jpg",
+    "name": "Microlab M105BT 2:1 Bluetooth Black Multimedia Speaker",
+    "category": "Speaker",
+    "brand": "Microlab",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Channel: 2:1; Connectivity Mode: Bluetooth & Wired; Memory Card Slot: No; USB Port: No; Remote Control: No; FM Radio: No; Color: Black"
+  },
+  {
+    "image": "images/microlab-onebar04-led-1-0-bluetooth-black-soundbar-speaker.jpg",
+    "name": "Microlab Onebar04 LED 1:0 Bluetooth Black Soundbar Speaker",
+    "category": "Speaker",
+    "brand": "Microlab",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Channel: 1:0; Connectivity Mode: Bluetooth & Wired; Memory Card Slot: No; USB Port: No; Remote Control: No; FM Radio: No; Voice Enabled: No; Touch Controls: No; Color: Black"
+  },
+  {
+    "image": "images/microlab-m109bt-2-1-multimedia-bluetooth-speaker.jpg",
+    "name": "Microlab M109BT 2.1 Multimedia Bluetooth Speaker",
+    "category": "Speaker",
+    "brand": "Microlab",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Channel: 2:1; Connectivity Mode: Bluetooth & Wired; Memory Card Slot: No; USB Port: No; Remote Control: No; FM Radio: No; Color: Black"
+  },
+  {
+    "image": "images/microlab-ms212-portable-bluetooth-soundbar.jpg",
+    "name": "Microlab MS212 Portable Bluetooth Soundbar",
+    "category": "Speaker",
+    "brand": "Microlab",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Channel: 1:0; Connectivity Mode: Bluetooth & Wired; Memory Card Slot: Yes; USB Port: Yes; Remote Control: No; FM Radio: Yes; Voice Enabled: No; Touch Controls: No; Color: Black"
+  },
+  {
+    "image": "images/microlab-g101bt-rgb-2-1-bluetooth-gaming-speaker.jpg",
+    "name": "Microlab G101BT RGB 2:1 Bluetooth Gaming Speaker",
+    "category": "Speaker",
+    "brand": "Microlab",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Channel: 2:1; Connectivity Mode: Bluetooth & Wired; Memory Card Slot: Yes; USB Port: Yes; Remote Control: Yes; FM Radio: Yes; Color: Black"
+  },
+  {
+    "image": "images/logitech-z313-2-1-speaker.jpg",
+    "name": "Logitech Z313 2:1 Speaker",
+    "category": "Speaker",
+    "brand": "Logitech",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Channel: 2:1; Connectivity Mode: Wired; Memory Card Slot: No; USB Port: No; Remote Control: No; FM Radio: No; Voice Enabled: No; Touch Controls: No; Color: Black"
+  },
+  {
+    "image": "images/lenovo-d20-30-19-5-inch-hd-display-hdmi-vga-monitor-66e9kac4my.jpg",
+    "name": "Lenovo D20-30 19.5 Inch HD+ Display HDMI, VGA Monitor #66E9KAC4MY",
+    "category": "Monitor",
+    "brand": "Lenovo",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Display Size (Inch): 19.5; Display Resolution: 1600x900; Panel Type: TN; Refresh Rate (Hz): 60Hz; Rotatable: No; HDMI Port: 1; Color: Black"
+  },
+  {
+    "image": "images/acer-ek240y-p6-23-8-inch-full-hd-display-hdmi-vga-black-monitor-um-qe1ss-601.jpg",
+    "name": "Acer EK240Y P6 23.8 Inch Full HD Display HDMI, VGA Black Monitor #UM.QE1SS.601",
+    "category": "Monitor",
+    "brand": "Acer",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Display Size (Inch): 23.8; Display Resolution: 1920x1080; Panel Type: IPS; Refresh Rate (Hz): 144Hz; Rotatable: No; HDMI Port: 1; Color: Black"
+  },
+  {
+    "image": "images/lenovo-l24-4c-23-8-inch-fhd-144hz-ips-professional-monitor.jpg",
+    "name": "Lenovo L24-4C 23.8 Inch FHD 144Hz IPS Professional Monitor",
+    "category": "Monitor",
+    "brand": "Lenovo",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Display Size (Inch): 23.8; Display Resolution: 1920x1080; Panel Type: IPS; Refresh Rate (Hz): 144Hz; App Name: Not Applicable; Rotatable: No; HDMI Port: 1; Color: White"
+  },
+  {
+    "image": "images/hp-series-3-pro-322pe-21-45-100hz-fhd-ips-monitor.jpg",
+    "name": "HP Series 3 Pro 322pe 21.45\" 100Hz FHD IPS Monitor",
+    "category": "Monitor",
+    "brand": "HP",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Display Size (Inch): 21.45; Display Resolution: 1920x1080; Panel Type: IPS; Refresh Rate (Hz): 100Hz; Rotatable: No; HDMI Port: 1; Color: Black"
+  },
+  {
+    "image": "images/dell-se2225hm-22-fhd-100hz-21-5-inch-viewable.jpg",
+    "name": "Dell SE2225HM 22'' FHD 100Hz (21.5 Inch Viewable)",
+    "category": "Monitor",
+    "brand": "Dell",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Display Size (Inch): 21.5; Display Resolution: 1920x1080; Panel Type: VA; Refresh Rate (Hz): 100Hz; Rotatable: No; HDMI Port: 1; Color: Black"
+  },
+  {
+    "image": "images/value-top-t860-micro-atx-casing-with-200w-psu.jpg",
+    "name": "Value-Top T860 Micro ATX Casing with 200w PSU",
+    "category": "Casing",
+    "brand": "Value-Top",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Case Type: Mini Tower; Supported Motherboard Type (Max.): Up to Micro-ATX; Optical Drive Bay: No; Cooling Fan (Built-In): 1; Lighting Fan: No; Power Supply (Built-In): Yes; Back-Connect Supported: No; Color: Black"
+  },
+  {
+    "image": "images/value-top-nubia-20f5-mini-tower-micro-atx-gaming-casing.jpg",
+    "name": "Value-Top NUBIA 20F5 Mini Tower Micro ATX Gaming Casing",
+    "category": "Casing",
+    "brand": "Value-Top",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Case Type: Mini Tower; Optical Drive Bay: No; Cooling Fan (Built-In): 5; Lighting Fan: ARGB; Power Supply (Built-In): No; Back-Connect Supported: No; Color: Black"
+  },
+  {
+    "image": "images/value-top-t861-micro-atx-casing-with-200w-psu.jpg",
+    "name": "Value-Top T861 Micro ATX Casing with 200w PSU",
+    "category": "Casing",
+    "brand": "Value-Top",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Case Type: Mini Tower; Supported Motherboard Type (Max.): Up to Micro-ATX; Optical Drive Bay: No; Cooling Fan (Built-In): 1; Lighting Fan: No; Power Supply (Built-In): Yes; Back-Connect Supported: No; Color: Black"
+  },
+  {
+    "image": "images/value-top-nubia-20f5w-white-micro-atx-gaming-casing.jpg",
+    "name": "Value-Top NUBIA 20F5W White Micro ATX Gaming Casing",
+    "category": "Casing",
+    "brand": "Value-Top",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Case Type: Mini Tower; Optical Drive Bay: No; Cooling Fan (Built-In): 5; Lighting Fan: ARGB; Power Supply (Built-In): No; Back-Connect Supported: No; Color: White"
+  },
+  {
+    "image": "images/value-top-t862-micro-atx-casing-with-200w-psu.jpg",
+    "name": "Value-Top T862 Micro ATX Casing with 200w PSU",
+    "category": "Casing",
+    "brand": "Value-Top",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Case Type: Mini Tower; Supported Motherboard Type (Max.): Up to Micro-ATX; Optical Drive Bay: No; Cooling Fan (Built-In): 1; Lighting Fan: No; Power Supply (Built-In): Yes; Back-Connect Supported: No; Color: Black"
+  },
+  {
+    "image": "images/value-top-nubia-20f5-mi-micro-atx-gaming-casing.jpg",
+    "name": "Value-Top NUBIA 20F5-MI Micro ATX Gaming Casing",
+    "category": "Casing",
+    "brand": "Value-Top",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Case Type: Mini Tower; Optical Drive Bay: No; Cooling Fan (Built-In): 5; Lighting Fan: ARGB; Power Supply (Built-In): No; Back-Connect Supported: No; Color: Black"
+  },
+  {
+    "image": "images/value-top-vt-v200h-mini-tower-micro-atx-black-casing-with-psu.jpg",
+    "name": "Value Top VT-V200H Mini Tower Micro ATX Black Casing with PSU",
+    "category": "Casing",
+    "brand": "Value",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Case Type: Mini Tower; Optical Drive Bay: No; Cooling Fan (Built-In): 1; Lighting Fan: No; Power Supply (Built-In): Yes; Back-Connect Supported: No; Color: Black"
+  },
+  {
+    "image": "images/value-top-nubia-21f3-mini-tower-micro-atx-gaming-casing.jpg",
+    "name": "Value-Top NUBIA 21F3 Mini Tower Micro ATX Gaming Casing",
+    "category": "Casing",
+    "brand": "Value-Top",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Case Type: Mini Tower; Optical Drive Bay: No; Cooling Fan (Built-In): 5; Lighting Fan: ARGB; Power Supply (Built-In): No; Back-Connect Supported: No; Color: Black"
+  },
+  {
+    "image": "images/msi-a520m-a-pro-amd-am4-micro-atx-motherboard.jpg",
+    "name": "MSI A520M-A Pro AMD AM4 Micro-ATX Motherboard",
+    "category": "Motherboard",
+    "brand": "MSI",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Form Factor: Micro-ATX; Chipset: AMD A520; Sockets Supported: AM4; Supported CPU: AMD Ryzen 5000 Series, 5000 G-Series, 4000 G-Series, 3000 Series and 3000 G-Series processors; Generation: Not Applicable; Memory Slot: 2; Memory Max.: 64GB; Back-Connect Design: No; Body Color: Black"
+  },
+  {
+    "image": "images/afox-ih61d3-ma2-intel-micro-atx-motherboard.jpg",
+    "name": "AFOX IH61D3-MA2 Intel Micro ATX Motherboard",
+    "category": "Motherboard",
+    "brand": "AFOX",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Form Factor: Micro-ATX; Chipset: Intel H61; Sockets Supported: LGA1155; Supported CPU: 2nd & 3rd gen Intel Core i7, Core i5, Core i3,Pentium, Celeron Processors; Generation: 2nd/3rd; Memory Slot: 2; Memory Max.: 16GB; Back-Connect Design: No; Body Color: Gray"
+  },
+  {
+    "image": "images/msi-b450m-a-pro-max-ii-ddr4-amd-am4-socket-motherboard.jpg",
+    "name": "MSI B450M-A PRO MAX II DDR4 AMD AM4 Socket Motherboard",
+    "category": "Motherboard",
+    "brand": "MSI",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Form Factor: Micro-ATX; Chipset: AMD B450; Sockets Supported: AM4; Supported CPU: AMD Ryzen 5000 Series, 5000 G-Series, 4000 G-Series, 3000 Series, 3000 G-Series, 2000 Series, 2000 G-Series and 1000 Series Desktop Processor and Athlon with Radeon Vega Graphics desktop processors.; Generation: Not Applicable; Memory Slot: 2; Memory Max.: 64GB; Back-Connect Design: No; Body Color: Black"
+  },
+  {
+    "image": "images/afox-ih81d3-ma2-intel-micro-atx-motherboard.jpg",
+    "name": "AFOX IH81D3-MA2 Intel Micro ATX Motherboard",
+    "category": "Motherboard",
+    "brand": "AFOX",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Form Factor: Micro-ATX; Chipset: Intel H81; Sockets Supported: LGA1150; Supported CPU: Intel 4th generation Core i7, Core i5, Core i3, Pentium, Celeron, Xeon Processors.; Generation: 4th; Memory Slot: 2; Memory Max.: 16GB; Back-Connect Design: No; Body Color: Black"
+  },
+  {
+    "image": "images/gigabyte-a520m-ds3h-micro-atx-amd-am4-motherboard.jpg",
+    "name": "Gigabyte A520M DS3H Micro-ATX AMD AM4 Motherboard",
+    "category": "Motherboard",
+    "brand": "Gigabyte",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Form Factor: Micro-ATX; Chipset: AMD A520; Sockets Supported: AM4; Supported CPU: Support for AMD Ryzen 5000 Series/ Ryzen 5000 G-Series/ Ryzen 4000 G-Series and Ryzen 3000 Series Processors; Generation: Not Applicable; Memory Slot: 4; Memory Max.: 128GB; Back-Connect Design: No; Body Color: Black"
+  },
+  {
+    "image": "images/afox-ih310cd4-ma2-intel-micro-atx-motherboard.jpg",
+    "name": "AFOX IH310CD4-MA2 Intel Micro ATX Motherboard",
+    "category": "Motherboard",
+    "brand": "AFOX",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Form Factor: Micro-ATX; Chipset: Intel 310C; Sockets Supported: LGA1151; Supported CPU: Intel Core i7 / Core i5 / Core i3 Processors, Intel 6th, 7th, 8th and 9th Gen (CPU Up To 95W); Generation: 6th/7th/8th/9th; Memory Slot: 2; Memory Max.: 64GB; Back-Connect Design: No; Body Color: Black"
+  },
+  {
+    "image": "images/gigabyte-b760m-h-ddr-13th-and-12th-gen-ma-tx-motherboard-speaker.jpg",
+    "name": "Gigabyte B760M H DDR 13th And 12th Gen MA TX Motherboard Speaker",
+    "category": "Motherboard",
+    "brand": "Gigabyte",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Form Factor: Micro-ATX; Chipset: Intel B760; Sockets Supported: LGA1700; Supported CPU: 12th / 13th / 14th Generation Intel Core i9/ i7/ i5/ i3 processors and Intel Pentium processors/ Intel Gold processors/ Intel Celeron processors.; Generation: 12th/13th/14th; Memory Slot: 2; Memory Max.: 64GB; Back-Connect Design: No; Body Color: Black"
+  },
+  {
+    "image": "images/havit-h2230d-3-5mm-wired-gaming-headphone.jpg",
+    "name": "Havit H2230d 3.5mm Wired Gaming Headphone",
+    "category": "Headphone",
+    "brand": "Havit",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Type: Gaming; Connection Type: Wired; Microphone: Yes; Plug Type: 1x3.5mm; Cable Length: 5.90 ft; Color: Black"
+  },
+  {
+    "image": "images/logitech-h110-stereo-headset-two-port.jpg",
+    "name": "Logitech H110 STEREO Headset (Two port)",
+    "category": "Headphone",
+    "brand": "Logitech",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Type: Regular; Connection Type: Wired; Microphone: Yes; Plug Type: 2x3.5mm; Cable Length: 6 ft.; Color: Black"
+  },
+  {
+    "image": "images/havit-gamenote-fuxi-h5d-gaming-headphone.jpg",
+    "name": "Havit Gamenote Fuxi-H5d Gaming Headphone",
+    "category": "Headphone",
+    "brand": "Havit",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Type: Gaming; Connection Type: Wired; Microphone: Yes; Plug Type: 1x3.5mm; Plug Details: 3.5mm; Cable Length: 6.88 ft.; Color: Black"
+  },
+  {
+    "image": "images/logitech-h151-stereo-headset-single-3-mm-jack.jpg",
+    "name": "Logitech H151 Stereo Headset Single 3.mm Jack",
+    "category": "Headphone",
+    "brand": "Logitech",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Type: Regular; Connection Type: Wired; Microphone: Yes; Plug Type: 1x3.5mm; Cable Length: 5.9 Ft; Color: Black"
+  },
+  {
+    "image": "images/havit-gamenote-h2037d-3-5mm-rgb-wired-gaming-headphone.jpg",
+    "name": "Havit Gamenote H2037d 3.5mm RGB Wired Gaming Headphone",
+    "category": "Headphone",
+    "brand": "Havit",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Type: Gaming; Connection Type: Wired; Microphone: Yes; Plug Type: 2x3.5mm, USB-A; Cable Length: 6.88 ft.; Color: White"
+  },
+  {
+    "image": "images/logitech-h340-stereo-usb-headset-with-microphone.jpg",
+    "name": "Logitech H340 Stereo USB Headset with Microphone",
+    "category": "Headphone",
+    "brand": "Logitech",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Type: Regular; Connection Type: Wired; Microphone: Yes; Plug Type: 1xUSB-A; Cable Length: 5.9 ft.; Color: Black"
+  },
+  {
+    "image": "images/havit-h2048u-gamenote-usb-7-1-gaming-headphone.jpg",
+    "name": "Havit H2048U Gamenote USB 7.1 Gaming Headphone",
+    "category": "Headphone",
+    "brand": "Havit",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Type: Gaming; Connection Type: Wired; Microphone: Yes; Plug Type: 1xUSB-A; Cable Length: 6.56 ft.; Color: Black & Green"
+  },
+  {
+    "image": "images/rapoo-h101-wired-stereo-headphone-single-pin-1.jpg",
+    "name": "Rapoo H101 Wired Stereo Headphone Single Pin - 1",
+    "category": "Headphone",
+    "brand": "Rapoo",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Type: Regular; Connection Type: Wired; Microphone: Yes; Plug Type: 1x3.5mm; Cable Length: Unmentioned; Color: Black"
+  },
+  {
+    "image": "images/havit-gamenote-h2015d-black-gaming-headphone.jpg",
+    "name": "Havit Gamenote H2015d Black Gaming Headphone",
+    "category": "Headphone",
+    "brand": "Havit",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Type: Gaming; Connection Type: Wired; Microphone: Yes; Plug Type: 1x3.5mm; Cable Length: 5.57 Ft; Color: Black"
+  },
+  {
+    "image": "images/rapoo-h102-wired-stereo-headphone-double-pin.jpg",
+    "name": "Rapoo H102 Wired Stereo Headphone Double Pin",
+    "category": "Headphone",
+    "brand": "Rapoo",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Type: Regular; Connection Type: Wired; Microphone: Yes; Plug Type: 2x3.5mm; Cable Length: Unmentioned; Color: Black"
+  },
+  {
+    "image": "images/y10-magnetic-bluetooth-neckband.jpg",
+    "name": "Y10 Magnetic Bluetooth Neckband",
+    "category": "Neckband & Power Strip",
+    "brand": "Y10",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Bluetooth 6.0 with ENC Noise Reduction; 80-Hour Total Battery Life (500mAh); LED Digital Battery Display; Three Adjustable Sound Modes (Music/Movie/Game); Magnetic Metal Ear Shells with Large-Button Control; 1 Hour Fast Charging & 10mm Drivers"
+  },
+  {
+    "image": "images/y9-magnetic-bluetooth-neckband.jpg",
+    "name": "Y9 Magnetic Bluetooth Neckband",
+    "category": "Neckband & Power Strip",
+    "brand": "Y9",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Bluetooth 6.0 with ENC Noise Reduction; 20-Hour Battery Life & 180H Standby; Skin-Friendly Silicone & Flexible TPE Design; 10mm Dynamic Drivers for Stereo Sound; 150mAh Battery with TYPE-C Fast Charging; Lightweight & Tangle-Free Comfort Fi"
+  },
+  {
+    "image": "images/deli-2-pin-6-port-white-power-strip-et405-3-meter.jpg",
+    "name": "Deli 2 Pin 6 Port White Power Strip # ET405 (3 Meter)",
+    "category": "Neckband & Power Strip",
+    "brand": "Deli",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Plug Type: 2 Pin (EU); Port: 6 Port; Cable Length: 3 Meter; Safety Shutter: Yes; Individual Switch: No; Color: White"
+  },
+  {
+    "image": "images/deli-ct711-4-port-2-meter-power-strip-2usb-1-type-c-sub-control-switch-with-2met.jpg",
+    "name": "Deli CT711 4 Port 2 Meter Power Strip 2USB + 1 Type-C Sub- Control Switch With 2Metre (2pin)",
+    "category": "Neckband & Power Strip",
+    "brand": "Deli",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Plug Type: European Standard Plug; Socket type: Universal Conventional Socket; Number of sockets: 4 + 2 USB-A + 1 Type C; Cable Length: 2 Meters"
+  },
+  {
+    "image": "images/a4tech-op-720-optical-usb-mouse.jpg",
+    "name": "A4TECH OP-720 Optical USB Mouse",
+    "category": "Mouse & Keyboard",
+    "brand": "A4TECH",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Type: Optical Mouse; Connection Type: Wired; Interface: USB; Style & Size: Ergonomic; Resolution: 1200 DPI; Lighting: No; Click Sound: Yes; Color: Black"
+  },
+  {
+    "image": "images/logitech-m90-usb-mouse-910-001795.jpg",
+    "name": "Logitech M90 USB Mouse #910-001795",
+    "category": "Mouse & Keyboard",
+    "brand": "Logitech",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Type: Optical Mouse; Connection Type: Wired; Interface: USB; Style & Size: Regular Small; Resolution: 1000 DPI; Lighting: No; Click Sound: Yes; Color: Black"
+  },
+  {
+    "image": "images/a4tech-op-330-wired-usb-optical-mouse.jpg",
+    "name": "A4TECH OP-330 Wired USB Optical Mouse",
+    "category": "Mouse & Keyboard",
+    "brand": "A4TECH",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Type: Optical Mouse; Connection Type: Wired; Interface: USB; Style & Size: Ergonomic; Resolution: 1200 DPI; Lighting: No; Click Sound: Yes; Color: Black"
+  },
+  {
+    "image": "images/logitech-b100-optical-usb-mouse-910-006605.jpg",
+    "name": "Logitech B100 Optical USB Mouse #910-006605",
+    "category": "Mouse & Keyboard",
+    "brand": "Logitech",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Type: Optical Mouse; Connection Type: Wired; Interface: USB; Style & Size: Regular Big; Resolution: 800 DPI; Lighting: No; Click Sound: Yes; Color: Black"
+  },
+  {
+    "image": "images/xtreme-xjogos-mu40r-optical-wired-black-mouse.jpg",
+    "name": "Xtreme XJOGOS MU40R Optical Wired Black Mouse",
+    "category": "Mouse & Keyboard",
+    "brand": "Xtreme",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Type: Optical Wired Mouse; Connection Type: Wired; Interface: USB; Style & Size: Regular Big; Lighting: LED; Click Sound: Yes; Color: Black"
+  },
+  {
+    "image": "images/pc-power-pcm-378-6d-wired-black-mouse.jpg",
+    "name": "Pc Power PCM-378-6D Wired Black Mouse",
+    "category": "Mouse & Keyboard",
+    "brand": "Pc",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Type: Optical Mouse; Connection Type: Wired; Interface: USB; Style & Size: Regular Big; Resolution: 800-1200-2400-3200 DPI; Lighting: No; Click Sound: Yes; Color: Black"
+  },
+  {
+    "image": "images/logitech-k120-black-usb-keyboard-with-bangla.jpg",
+    "name": "Logitech K120 Black USB Keyboard with Bangla",
+    "category": "Mouse & Keyboard",
+    "brand": "Logitech",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Type: USB Keyboard; Interface: USB; Lighting: No; Mechanical (Key): No; Switch Type: Membrane Switch; Color: Black; Combo Package: Keyboard only"
+  },
+  {
+    "image": "images/a4tech-krs-82bd-black-wired-multimedia-keyboard-with-bangla.jpg",
+    "name": "A4TECH KRS-82BD Black Wired Multimedia Keyboard with Bangla",
+    "category": "Mouse & Keyboard",
+    "brand": "A4TECH",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Type: Multimedia Keyboard; Interface: USB; Lighting: No; Mechanical (Key): No; Switch Type: Membrane Switch; Color: Black; Combo Package: Keyboard only"
+  },
+  {
+    "image": "images/rapoo-nk2600-spill-resistant-wired-black-keyboard-with-bangla.jpg",
+    "name": "Rapoo NK2600 Spill- Resistant Wired Black Keyboard with Bangla",
+    "category": "Mouse & Keyboard",
+    "brand": "Rapoo",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Type: Spill-Resistant Keyboard; Interface: USB; Lighting: No; Mechanical (Key): No; Switch Type: Membrane Switch; Color: Black; Combo Package: Keyboard only"
+  },
+  {
+    "image": "images/value-top-usb-keyboard-k2817u-wired-multimedia-office.jpg",
+    "name": "Value-Top USB Keyboard K2817U Wired Multimedia Office",
+    "category": "Mouse & Keyboard",
+    "brand": "Value-Top",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Type: Multimedia Office Keyboard; Interface: USB; Lighting: No; Mechanical (Key): No; Switch Type: Membrane Switch; Color: Black; Combo Package: Keyboard only"
+  },
+  {
+    "image": "images/hiksemi-hs-tf-cs1-neo-lite-64gb-microsd-memory-card.jpg",
+    "name": "Hiksemi HS-TF-CS1 NEO-LITE 64GB microSD Memory Card",
+    "category": "ETC",
+    "brand": "Hiksemi",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Capacity: 64GB; Format: MicroSDHC, MicroSD, MicroSDXC; Max. read speed: 92MB/s; Max. write speed: 30MB/s"
+  },
+  {
+    "image": "images/hiksemi-hs-tf-cs1-neo-lite-128gb-microsd-memory-card.jpg",
+    "name": "Hiksemi HS-TF-CS1 NEO-LITE 128GB microSD Memory Card",
+    "category": "ETC",
+    "brand": "Hiksemi",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Capacity: 128GB; Format: MicroSDHC, MicroSD, MicroSDXC; Max. read speed: 92MB/s; Max. write speed: 30MB/s"
+  },
+  {
+    "image": "images/a10-led-display-2gb-ram-16gb-rom-smart-android-projector.jpg",
+    "name": "A10 LED Display 2GB Ram 16GB ROM Smart Android projector",
+    "category": "ETC",
+    "brand": "A10",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Resolution: 720p HD native resolution with 4K video support; Ram: 2GB LPDDR3, Rom: 16GB; Version: Android 14 with access to 4000+ apps; WiFi: Dual-band 5G/2.4G Wi-Fi and Bluetooth 5.1; Focus: Electric focus for clear, sharp images"
+  },
+  {
+    "image": "images/logitech-c270-webcam.jpg",
+    "name": "Logitech C270 Webcam",
+    "category": "ETC",
+    "brand": "Logitech",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Interface(s): USB; USB Type: USB 2.0; Sensor Resolution (MP): 0.9MP; Frame Rate: 30FPS; Plug & Play Operation: Yes; Color: Black"
+  },
+  {
+    "image": "images/eset-internet-security-1-user-1-year-license-essential-r.jpg",
+    "name": "Eset INTERNET SECURITY 1 USER 1 YEAR LICENSE ESSENTIAL(R)",
+    "category": "ETC",
+    "brand": "Eset",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Award-winning antivirus; Secures your financial transactions; Prevents malware; Personal firewall"
+  },
+  {
+    "image": "images/eset-internet-security-3-user-for-1-year.jpg",
+    "name": "ESET Internet Security 3 User for 1 Year",
+    "category": "ETC",
+    "brand": "ESET",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Award-winning antivirus; Secures your financial transactions; Prevents malware; Personal firewall"
+  },
+  {
+    "image": "images/prolink-pro2701sfc-650va-offline-ups-with-plastic-body.jpg",
+    "name": "Prolink PRO2701SFC 650VA Offline UPS with Plastic Body",
+    "category": "ETC",
+    "brand": "Prolink",
+    "price": null,
+    "oldPrice": null,
+    "specs": "Type: Offline UPS; Input Voltage (V): 290V; Output Voltage (V): 220V; Load Capacity: 450W; Back up time: Up to 15 Minutes; Body Material: Plastic; Color: Black"
   }
 ]
