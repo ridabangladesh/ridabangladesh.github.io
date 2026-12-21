@@ -38,7 +38,9 @@
   fetch('products.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (all) {
     var p = all.filter(function (x) { return slug(x.name) === key; })[0];
     if (!key || !p) return notFound();
-    document.title = p.name + ' | Rida Bangladesh';
+    document.title = p.name + ' price in Bangladesh | Rida Bangladesh';
+    var md = document.createElement('meta'); md.name = 'description'; md.content = p.description || p.name; document.head.appendChild(md);
+    var cl = document.createElement('link'); cl.rel = 'canonical'; cl.href = 'https://ridabangladesh.github.io/product.html?p=' + encodeURIComponent(key); document.head.appendChild(cl);
     document.getElementById('crumbName').textContent = p.name;
     var c = document.getElementById('crumbCat'); c.textContent = p.category; c.href = 'index.html?cat=' + encodeURIComponent(p.category) + '#products';
     var msg = encodeURIComponent('Hello Rida Bangladesh, I want to know about: ' + p.name);
