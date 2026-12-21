@@ -50,7 +50,8 @@
       '<div class="d-info"><div class="brand">' + esc(p.brand) + ' · ' + esc(p.category) + '</div><h1>' + esc(p.name) + '</h1>' + price +
       '<p class="d-note">Price and stock change often. Message or call us to confirm before you order.</p>' +
       '<div class="d-actions"><a class="btn whatsapp" href="https://wa.me/' + PHONE + '?text=' + msg + '" target="_blank" rel="noopener">Ask on WhatsApp</a><a class="btn solid" href="tel:+' + PHONE + '">Call 01409477673</a></div></div></div>' +
-      (p.specs ? '<section class="d-specs"><h2>Full specifications</h2><table><tbody>' + specRows(p.specs) + '</tbody></table></section>' : '');
+      (p.description ? '<section class="d-specs"><h2>Description</h2><p>' + esc(p.description) + '</p></section>' : '') +
+      (p.specs ? '<section class="d-specs"><h2>Specifications</h2><table><tbody>' + specRows(p.specs) + '</tbody></table></section>' : '');
     var rel = all.filter(function (x) { return x.category === p.category && x.name !== p.name; }).slice(0, 4);
     if (rel.length) { document.getElementById('relatedGrid').innerHTML = rel.map(miniCard).join(''); document.getElementById('related').hidden = false; }
   }).catch(function () {
