@@ -71,7 +71,8 @@ function init() {
     }
   });
 
-  applyFilters();
+  const wanted = new URLSearchParams(location.search).get("cat");
+  if (cats.includes(wanted)) setCat(wanted); else applyFilters();
 }
 
 function setCat(cat) {
@@ -112,7 +113,7 @@ function applyFilters() {
   filtered = products.filter(p => {
     const matchCat = activeCat === "all" || (p.category || "") === activeCat;
     const haystack = [
-      p.brand, p.name, p.category, p.specs,
+      p.brand, p.name, p.category, p.specs, p.description,
       p.price !== null && p.price !== undefined ? String(p.price) : ""
     ].join(" ").toLowerCase();
     const matchText = haystack.includes(q);
@@ -153,16 +154,18 @@ function render() {
       ? `<div class="price-line"><span class="price">${price}</span>${oldPrice && oldPrice !== price ? `<span class="old-price">${oldPrice}</span>` : ""}</div>`
       : `<div class="price-line"><span class="no-price">Price on request</span></div>`;
 
+    const link = "product.html?p=" + encodeURIComponent(String(p.name).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, ""));
     card.innerHTML = `
-      <img src="${escapeHtml(p.image)}" alt="${escapeHtml(p.name || "")}" loading="lazy"
-           onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22230%22 height=%22200%22><rect width=%22230%22 height=%22200%22 fill=%22%23f1f5f9%22/><text x=%2250%22 y=%2250%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%2394a3b8%22 font-size=%2214%22>No image</text></svg>'">
+      <a class="thumb" href="${link}"><img src="${escapeHtml(p.image)}" alt="${escapeHtml(p.name || "")}" loading="lazy"
+           onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22230%22 height=%22200%22><rect width=%22230%22 height=%22200%22 fill=%22%23f1f5f9%22/><text x=%2250%22 y=%2250%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%2394a3b8%22 font-size=%2214%22>No image</text></svg>'"></a>
       <div class="card-body">
         <div class="brand">${escapeHtml(p.brand || "")}</div>
-        <div class="name">${escapeHtml(p.name || "")}</div>
+        <div class="name"><a href="${link}">${escapeHtml(p.name || "")}</a></div>
         <div class="category">${escapeHtml(p.category || "")}</div>
-        <div class="specs">${escapeHtml(p.specs || "")}</div>
+        <div class="specs">${escapeHtml(p.description || "")}</div>
         ${priceHtml}
         <div class="card-actions">
+          <a class="btn" href="${link}">View details</a>
           <button class="btn primary" onclick="location.href='tel:${PHONE}'">Call 01409477673</button>
           <a class="btn whatsapp" href="https://wa.me/${WHATSAPP}?text=Hi%20Rida%20Bangladesh,%20I%20am%20interested%20in%20${encodeURIComponent(p.name || "a product")}%20(${escapeHtml(p.brand || "")})" target="_blank" rel="noopener">WhatsApp</a>
         </div>
