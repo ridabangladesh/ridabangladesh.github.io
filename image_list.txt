@@ -1,4 +1,4 @@
-images/gigasonic-rda-1707w-17-inch-led-square-monitor.jpg
+images/https://www.startech.com.bd/image/cache/catalog/monitor/gigasonic/rda-1705m/rda-1705m-01-500x500.webp
 images/gigasonic-rb-g185s-300c-18-5-hd-led-monitor.jpg
 images/gigasonic-rb-g215s-400c-21-5-fhd-led-monitor.jpg
 images/gigasonic-gs-21-5fhd500s9-21-5-75hz-fhd-ips-gaming-monitor.jpg
