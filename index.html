@@ -1,47 +1,329 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Rida Bangladesh sells computers, components and accessories in Rajshahi. Browse products, then call or WhatsApp to confirm price and stock.">
-<title>Rida Bangladesh | Computers, parts and accessories in Rajshahi</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css"></head>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Product Catalog</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; font-family: Arial, Helvetica, sans-serif; background: #f7f8fa; color: #1a1a1a; }
+  body { line-height: 1.5; }
+
+  header {
+    background: #1f4e78;
+    color: #fff;
+    padding: 1.5rem 1rem;
+    text-align: center;
+  }
+  header h1 { margin: 0; font-size: 1.75rem; font-weight: 700; letter-spacing: 0.5px; }
+  header p { margin: 0.25rem 0 0; font-size: 0.95rem; opacity: 0.9; }
+
+  .controls {
+    max-width: 1200px;
+    margin: 1rem auto;
+    padding: 0 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+  .controls-row { display: flex; gap: 1rem; align-items: center; flex-wrap: wrap; }
+  .search-box { position: relative; flex: 1; min-width: 220px; max-width: 480px; }
+  .search-box input {
+    width: 100%; padding: 0.7rem 1rem 0.7rem 2.6rem;
+    font-size: 0.95rem; border: 1px solid #d1d5db; border-radius: 8px;
+    outline: none; background: #fff;
+  }
+  .search-box input:focus { border-color: #1f4e78; box-shadow: 0 0 0 3px rgba(31,78,120,0.15); }
+  .search-box::before {
+    content: "\1F50D"; position: absolute; left: 0.75rem; top: 50%;
+    transform: translateY(-50%); font-size: 1rem; opacity: 0.65;
+  }
+  .toggle-wrap { display: flex; align-items: center; gap: 0.4rem; font-size: 0.9rem; color: #374151; cursor: pointer; white-space: nowrap; }
+  .toggle-wrap input { accent-color: #1f4e78; }
+  .count-badge {
+    font-size: 0.85rem; color: #6b7280; margin-left: auto;
+    background: #eef2f7; padding: 0.35rem 0.8rem; border-radius: 14px;
+  }
+
+  .filters { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
+  .filter-btn {
+    padding: 0.45rem 0.9rem; font-size: 0.88rem; border: 1px solid #d1d5db;
+    border-radius: 20px; background: #fff; cursor: pointer; color: #374151;
+    transition: all 0.2s; white-space: nowrap;
+  }
+  .filter-btn:hover { border-color: #1f4e78; color: #1f4e78; }
+  .filter-btn.active { background: #1f4e78; color: #fff; border-color: #1f4e78; }
+
+  .grid {
+    max-width: 1200px;
+    margin: 0 auto 2rem;
+    padding: 0 1rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 1rem;
+  }
+  .card {
+    background: #fff; border: 1px solid #e5e7eb; border-radius: 10px;
+    overflow: hidden; display: flex; flex-direction: column;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .card:hover { transform: translateY(-3px); box-shadow: 0 10px 25px rgba(0,0,0,0.08); border-color: #1f4e78; }
+  .card img { width: 100%; height: 190px; object-fit: cover; background: #f3f4f6; display: block; }
+  .card-body { padding: 0.9rem; display: flex; flex-direction: column; flex: 1; }
+  .brand { font-weight: 700; font-size: 0.95rem; color: #1f4e78; margin-bottom: 0.15rem; }
+  .name { font-size: 0.85rem; color: #4b5563; margin-bottom: 0.5rem; overflow: hidden; text-overflow: ellipsis; display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; }
+  .category { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.5px; color: #6b7280; background: #eef2f7; padding: 0.15rem 0.5rem; border-radius: 4px; display: inline-block; margin-bottom: 0.6rem; }
+  .spec { font-size: 0.82rem; color: #374151; flex: 1; line-height: 1.45; margin-bottom: 0.6rem; }
+  .price-line { margin: auto 0 0.7rem; }
+  .price { font-size: 1.15rem; font-weight: 700; color: #15803d; }
+  .old-price { font-size: 0.85rem; color: #9ca3af; text-decoration: line-through; margin-left: 0.4rem; }
+  .no-price { font-size: 0.85rem; color: #9ca3af; font-style: italic; }
+
+  .empty { text-align: center; padding: 3rem 1rem; color: #6b7280; font-size: 1.1rem; display: none; grid-column: 1 / -1; }
+  .empty.show { display: block; }
+
+  .modal { display: none; position: fixed; inset: 0; z-index: 1000; background: rgba(0,0,0,0.6); }
+  .modal.open { display: flex; align-items: center; justify-content: center; padding: 1rem; }
+  .modal-content {
+    background: #fff; border-radius: 12px; width: 100%; max-width: 760px; max-height: 90vh;
+    overflow: auto; display: flex; flex-direction: column; position: relative;
+  }
+  .modal-close {
+    position: absolute; top: 0.75rem; right: 1rem; background: #1f4e78; color: #fff;
+    border: none; width: 34px; height: 34px; border-radius: 50%; cursor: pointer;
+    font-size: 1.4rem; line-height: 1; display: flex; align-items: center; justify-content: center;
+    z-index: 10; box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  }
+  .modal-close:hover { background: #154063; }
+  .modal-body { padding: 1.25rem; display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+  .modal-body img { width: 100%; height: auto; border-radius: 8px; border: 1px solid #e5e7eb; background: #f3f4f6; }
+  .modal-info { display: flex; flex-direction: column; justify-content: center; }
+  .modal h2 { margin: 0 0 0.4rem; font-size: 1.35rem; color: #1f4e78; }
+  .modal .brand { font-size: 1rem; }
+  .modal .name { font-size: 1rem; color: #4b5563; margin-bottom: 0.9rem; }
+  .modal .category { margin-bottom: 1rem; }
+  .modal .spec { font-size: 0.95rem; color: #374151; line-height: 1.55; }
+  .modal .price-line { margin: 1rem 0 0; }
+  @media (max-width: 640px) { .modal-body { grid-template-columns: 1fr; } }
+
+  footer {
+    text-align: center; padding: 1.5rem 1rem; color: #6b7280;
+    font-size: 0.85rem; border-top: 1px solid #e5e7eb;
+  }
+</style>
+</head>
 <body>
-<header class="top"><div class="wrap nav">
-<a class="logo" href="#home"><span class="logo-mark">R</span><span>Rida Bangladesh</span></a>
-<nav aria-label="Main"><a href="#products">Products</a><a href="#contact">Contact</a></nav>
-<a class="nav-call" href="tel:+8801409477673">Call 01409477673</a></div></header>
 
-<main id="home">
-<section class="hero"><div class="wrap hero-inner">
-<h1>Computers, parts and accessories in Rajshahi.</h1>
-<p class="intro">Search the catalogue, then call or message us to confirm today's price and stock.</p>
-<div class="search-wrap"><label class="hero-search"><span class="sr">Search products</span>
-<input id="search" type="search" role="combobox" aria-expanded="false" aria-controls="suggest" aria-autocomplete="list" placeholder="Try “best gaming keyboard”, “headphone” or “SSD”" autocomplete="off">
-<button type="button" id="searchBtn">Search</button></label>
-<ul id="suggest" class="suggest" role="listbox" hidden></ul></div>
-<div id="chips" class="chips" aria-label="Categories"></div>
-</div></section>
+<header>
+  <h1>Product Catalog</h1>
+  <p>Brand &bull; Category &bull; Specs &bull; Images</p>
+</header>
 
-<section class="notice"><div class="wrap notice-inner"><p><strong>Prices change.</strong> Please call <a href="tel:+8801409477673">01409477673</a> or message us on WhatsApp to confirm price and stock before you order.</p></div></section>
-
-<section id="products" class="catalog wrap">
-<div class="section-head"><h2>Products</h2><span id="count" class="count" aria-live="polite"></span></div>
-<div class="tools">
-<select id="category" aria-label="Filter by category"><option value="all">All categories</option></select>
-<select id="sort" aria-label="Sort products"><option value="default">Featured order</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select>
+<div class="controls">
+  <div class="controls-row">
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Search by brand, name, category, or spec&#8230;">
+    </div>
+    <label class="toggle-wrap">
+      <input type="checkbox" id="hiddenToggle"> Show hidden products
+    </label>
+    <span class="count-badge" id="countBadge">0 products</span>
+  </div>
+  <div class="filters" id="filters"></div>
 </div>
-<p id="searchNote" class="search-note" aria-live="polite"></p>
-<div id="grid" class="grid"><p class="loading">Loading products…</p></div>
-<p class="catalog-note">Product details are for reference only and do not show live inventory. Always call to verify current stock and price.</p>
-</section>
 
-<section id="contact" class="contact"><div class="wrap contact-inner">
-<div><h2>Talk to us before you buy.</h2><p>Ask about price, stock, warranty or a custom PC build. We reply on WhatsApp and phone.</p></div>
-<div class="contact-actions"><a class="btn light" href="tel:+8801409477673">Call 01409477673</a><a class="btn whatsapp" href="https://wa.me/8801409477673" target="_blank" rel="noopener">WhatsApp us</a></div>
-</div></section>
-</main>
+<div class="grid" id="grid"></div>
+<div class="empty" id="empty">No products match your search.</div>
 
-<footer><div class="wrap foot"><a class="logo" href="#home"><span class="logo-mark">R</span><span>Rida Bangladesh</span></a><span>© <span id="year"></span> Rida Bangladesh. All rights reserved.</span><a href="tel:+8801409477673">01409477673</a></div></footer>
+<footer>
+  <p><strong>Notes:</strong> Data loaded from products.json. Brand, category, and name come from the catalog;
+  specs are as provided. Images are .webp files from the images/ folder.</p>
+</footer>
 
-<div class="dock" aria-label="Contact"><a href="tel:+8801409477673">Call</a><a href="https://wa.me/8801409477673" target="_blank" rel="noopener">WhatsApp</a></div>
-<script src="app.js"></script></body></html>
+<div class="modal" id="modal">
+  <button class="modal-close" id="modalClose" aria-label="Close">&#215;</button>
+  <div class="modal-content">
+    <div class="modal-body">
+      <img id="modalImg" src="" alt="">
+      <div class="modal-info">
+        <h2 id="modalBrand"></h2>
+        <div class="brand" id="modalName"></div>
+        <div class="category" id="modalCategory"></div>
+        <div class="spec" id="modalSpec"></div>
+        <div class="price-line" id="modalPrice"></div>
+      </div>
+    </div>
+    <div class="card-footer" style="padding:0.9rem 1.25rem; border-top:1px solid #f1f5f9;">
+      <button class="view-btn" style="width:100%;padding:0.6rem;background:#f1f5f9;border:1px solid #cbd5e1;color:#1f4e78;border-radius:6px;cursor:pointer;font-weight:600;" onclick="document.getElementById('modal').classList.remove('open')">Close</button>
+    </div>
+  </div>
+</div>
+
+<script>
+const DATA_FILE = "products.json";
+
+let allProducts = [];
+let filtered = [];
+
+async function loadData() {
+  try {
+    const res = await fetch(DATA_FILE);
+    if (!res.ok) throw new Error("Could not load products.json");
+    const data = await res.json();
+    allProducts = Array.isArray(data) ? data : (data.products || []);
+    init();
+  } catch (err) {
+    document.getElementById("grid").innerHTML =
+      '<div class="empty show">Failed to load products.json. Make sure it is in the same folder as index.html.</div>';
+    console.error(err);
+  }
+}
+
+function init() {
+  const filterContainer = document.getElementById("filters");
+  const searchInput = document.getElementById("searchInput");
+  const hiddenToggle = document.getElementById("hiddenToggle");
+  const countBadge = document.getElementById("countBadge");
+  const grid = document.getElementById("grid");
+  const empty = document.getElementById("empty");
+
+  const categories = [...new Set(allProducts.map(p => p.category))].sort();
+
+  const allBtn = document.createElement("button");
+  allBtn.type = "button";
+  allBtn.className = "filter-btn active";
+  allBtn.textContent = "All";
+  allBtn.onclick = () => setFilter("All");
+  filterContainer.appendChild(allBtn);
+
+  categories.forEach(cat => {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "filter-btn";
+    btn.textContent = cat;
+    btn.onclick = () => setFilter(cat);
+    filterContainer.appendChild(btn);
+  });
+
+  let activeCat = "All";
+  let showHidden = false;
+
+  function setFilter(cat) {
+    activeCat = cat;
+    [...filterContainer.children].forEach(b => {
+      b.classList.toggle("active", b.textContent === cat);
+    });
+    applyFilters();
+  }
+
+  hiddenToggle.addEventListener("change", () => {
+    showHidden = hiddenToggle.checked;
+    applyFilters();
+  });
+
+  searchInput.addEventListener("input", applyFilters);
+
+  function applyFilters() {
+    const q = searchInput.value.toLowerCase().trim();
+    filtered = allProducts.filter(p => {
+      const matchHidden = showHidden || !p.hidden;
+      const matchCat = activeCat === "All" || p.category === activeCat;
+      const haystack = [
+        p.brand, p.name, p.category, p.specs,
+        p.price !== null && p.price !== undefined ? String(p.price) : ""
+      ].join(" ").toLowerCase();
+      const matchText = haystack.includes(q);
+      return matchHidden && matchCat && matchText;
+    });
+    countBadge.textContent = `${filtered.length} product${filtered.length !== 1 ? "s" : ""}`;
+    render();
+    empty.classList.toggle("show", filtered.length === 0);
+    grid.style.display = filtered.length === 0 ? "none" : "grid";
+  }
+
+  function render() {
+    grid.innerHTML = "";
+    filtered.forEach(p => {
+      const card = document.createElement("article");
+      card.className = "card";
+      const price = (p.price !== null && p.price !== undefined) ? Number(p.price) : null;
+      const oldPrice = (p.oldPrice !== null && p.oldPrice !== undefined) ? Number(p.oldPrice) : null;
+      let priceHtml = "";
+      if (price !== null && !isNaN(price)) {
+        priceHtml = `<div class="price-line"><span class="price">${formatMoney(price)}</span>` +
+          (oldPrice !== null && oldPrice !== price && !isNaN(oldPrice)
+            ? `<span class="old-price">${formatMoney(oldPrice)}</span>` : "") + `</div>`;
+      } else {
+        priceHtml = `<div class="price-line"><span class="no-price">Price on request</span></div>`;
+      }
+      card.innerHTML = `
+        <img src="${escapeHtml(p.image)}" alt="${escapeHtml(p.name)}" loading="lazy"
+             onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22250%22 height=%22190%22><rect width=%22250%22 height=%22190%22 fill=%22%23e5e7eb%22/><text x=%2250%22 y=%2250%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%239ca3af%22 font-size=%2214%22>No image</text></svg>'">
+        <div class="card-body">
+          <div class="brand">${escapeHtml(p.brand || "")}</div>
+          <div class="name">${escapeHtml(p.name || "")}</div>
+          <div class="category">${escapeHtml(p.category || "")}</div>
+          <div class="spec">${escapeHtml(p.specs || "")}</div>
+          ${priceHtml}
+        </div>
+        <div class="card-footer" style="padding:0 0.9rem 0.9rem;">
+          <button class="view-btn" type="button" style="width:100%;padding:0.5rem;background:#f1f5f9;border:1px solid #cbd5e1;color:#1f4e78;border-radius:6px;cursor:pointer;font-weight:600;font-size:0.9rem;" onclick="openModal(${JSON.stringify(p).replace(/"/g, '&quot;')})">View details</button>
+        </div>
+      `;
+      grid.appendChild(card);
+    });
+  }
+
+  const modal = document.getElementById("modal");
+  const modalClose = document.getElementById("modalClose");
+  const mImg = document.getElementById("modalImg");
+  const mBrand = document.getElementById("modalBrand");
+  const mName = document.getElementById("modalName");
+  const mCategory = document.getElementById("modalCategory");
+  const mSpec = document.getElementById("modalSpec");
+  const mPrice = document.getElementById("modalPrice");
+
+  window.openModal = function(p) {
+    mImg.src = p.image || "";
+    mImg.alt = p.name || "";
+    mBrand.textContent = p.brand || "";
+    mName.textContent = p.name || "";
+    mCategory.textContent = p.category || "";
+    mSpec.textContent = p.specs || "";
+    const price = (p.price !== null && p.price !== undefined) ? Number(p.price) : null;
+    const oldPrice = (p.oldPrice !== null && p.oldPrice !== undefined) ? Number(p.oldPrice) : null;
+    if (price !== null && !isNaN(price)) {
+      mPrice.innerHTML = `<span class="price">${formatMoney(price)}</span>` +
+        (oldPrice !== null && oldPrice !== price && !isNaN(oldPrice)
+          ? ` <span class="old-price">${formatMoney(oldPrice)}</span>` : "");
+    } else {
+      mPrice.innerHTML = `<span class="no-price">Price on request</span>`;
+    }
+    modal.classList.add("open");
+  };
+
+  modalClose.addEventListener("click", () => modal.classList.remove("open"));
+  modal.addEventListener("click", (e) => { if (e.target === modal) modal.classList.remove("open"); });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") modal.classList.remove("open"); });
+
+  applyFilters();
+}
+
+function formatMoney(v) {
+  return "৳ " + Number(v).toLocaleString("en-BD");
+}
+
+function escapeHtml(s) {
+  return String(s ?? "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#039;");
+}
+
+loadData();
+</script>
+
+</body>
+</html>
