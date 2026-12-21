@@ -6,7 +6,6 @@ A static GitHub Pages product catalogue website.
 - Responsive landing page and product catalogue
 - Search, category filter and price sorting
 - Product images and specification links
-- Call and WhatsApp contact: 01409477673
 - Stock and price confirmation notice
 
 ## Publishing
