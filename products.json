@@ -9,15 +9,6 @@
     "specs": "Size: 2.5 inch; External Interface: SATA 3; Supporting Max. Hard Drive Capacity: 120GB; Usage Application: Client PCs; Interface: SATA3 6Gb/s (compatible with SATA3 3Gb/s and SATA3 1.5Gb/s); NAND Flash Memory: 3D NAND; Controller: SMI; Sequential Read: Max. 562MB/s; Sequential Write: Max. 468MB/s"
   },
   {
-    "image": "images/swat-ssd-120gb-sata-2-3inch.jpg",
-    "name": "Swat SSD 120GB SATA 2.3Inch",
-    "category": "SSD",
-    "brand": "Swat",
-    "price": null,
-    "oldPrice": null,
-    "specs": "Model: SWAT SCS69 120GB; Type: Internal SSD; Storage: 120GB; Form Factor (Inch): 2.5 Inch; Interface(s): SATAIII 6GB/s; Read Speed (Max.): Up To 590MB/s; Write Speed (Max.): Up To 500MB/s; Color: Black"
-  },
-  {
     "image": "images/microlab-tmn1-4-1-black-multimedia-speaker.jpg",
     "name": "Microlab TMN1 4:1 Black Multimedia Speaker",
     "category": "Speaker",
