@@ -153,3 +153,5 @@ footer .logo{background:#fff;border-radius:8px;padding:.5rem}
 .d-specs th,.d-specs td{padding:.5rem;overflow-wrap:anywhere}
 footer{padding-bottom:6rem}
 }
+
+.about p{color:var(--muted);max-width:75ch}
