@@ -8,18 +8,14 @@
     "oldPrice": null,
     "specs": "Brand: 1stPlayer; Product type: Computer case; Model: Bv5",
     "hidden": false,
-    "description": "Form Factor / Motherboard: M-ATX / ITX\nDimensions (L × W × H): 340 × 270 × 375 mm\nWeight: 3.4 kg (net) / 4.3 kg (gross)\nMaterials: SPCC steel (0.5 mm), front & side tempered glass, plastic\nExpansion Slots: 4 PCI slots\nDrive Bays: 1 × 3.5\" HDD, 2 × 2.5\" SSD\nMax Clearances: CPU cooler 155 mm | GPU 320 mm | PSU 170 mm (bottom-mounted)\nFan Support (up to 7 × 120 mm): Top 2 × 120 mm, Side 2 × 120 mm, Bottom 2 × 120 mm, Rear 1 × 120 mm\nRadiator Support: Top 240 mm | Side 240 mm\nI/O Panel: 1 × USB 3.0, 2 × USB 2.0, HD Audio\nDust Filters: Magnetic quick-release on top & bottom."
-  },
-  {
-    "image": "images/1stplayer-computer-case-bv7-cover-thum.webp",
-    "name": "1Stplayer Computer Case Bv7",
+    "description": "Brand: 1stPlayer; Product type: Computer case; Model: Bv5",
     "category": "Casing",
     "brand": "1stPlayer",
     "price": null,
     "oldPrice": null,
     "specs": "Brand: 1stPlayer; Product type: Computer case; Model: Bv7",
     "hidden": false,
-    "description": "Form Factor / Motherboard: ATX / M-ATX / ITX\nDimensions (L × W × H): 425 × 275 × 398 mm\nWeight: 4.8 kg (net) / 6.0 kg (gross)\nMaterials: SPCC steel (0.5 mm), front & side tempered glass, plastic\nExpansion Slots: 7 PCI slots\nDrive Bays: 1 × 3.5\" HDD, 2 × 2.5\" SSD\nMax Clearances: CPU cooler 160 mm (listed up to 170 mm at retailers) | GPU 405–410 mm | PSU 210 mm (bottom-mounted)\nFan Support (up to 10 × 120 mm): Top 3 × 120 mm / 2 × 140 mm, Side 3 × 120 mm, Bottom 3 × 120 mm, Rear 1 × 120 mm\nRadiator Support: Top 360 mm / 240 mm | Side 240 mm\nI/O Panel: 2 × USB 3.0, 1 × USB 2.0, HD Audio\nDust Filters: Magnetic quick-release on top & bottom."
+    "description": "Brand: 1stPlayer; Product type: Computer case; Model: Bv5",
   },
   {
     "image": "images/1stplayer-computer-case-gm7-cover-thum.webp",
